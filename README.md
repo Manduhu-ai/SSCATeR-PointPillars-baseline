@@ -9,6 +9,13 @@ This is a GPU implementation of PointPillars for a LiDAR stream that arrives in 
 
 This is the completed version. The design is: receive queue, grid queue, bit-mask compaction, scatter-based sparse conv, subM convs and deconv merge.
 
+## Paper
+
+This work is related to the paper:
+
+A. Dow, M. Manduhu, M. Santos, B. Bartlett, G. Dooly and J. Riordan, "SSCATeR: Sparse Scatter-Based Convolution Algorithm with Temporal Data Recycling for Real-Time 3D Object Detection in LiDAR Point Clouds," *IEEE Sensors Journal*, vol. 26, no. 6, pp. 7853–7874, Mar. 2026.
+[doi:10.1109/JSEN.2026.3658228](https://doi.org/10.1109/JSEN.2026.3658228) · [arXiv:2512.08557](https://arxiv.org/abs/2512.08557)
+
 ## Build
 
 ```
@@ -150,3 +157,20 @@ The default anchor table has 21 entries: 7 sizes × 3 yaws. This is a placeholde
 | `lidar_input.cuh` | synthetic scanning LiDAR and KITTI input |
 | `tools/check_reference.py` | dense NumPy reference |
 | `tools/cpu_emulator/` | CPU emulation for testing without a GPU |
+
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@article{dow2026sscater,
+  title   = {{SSCATeR}: Sparse Scatter-Based Convolution Algorithm with Temporal Data Recycling for Real-Time {3D} Object Detection in {LiDAR} Point Clouds},
+  author  = {Dow, Alexander and Manduhu, Manduhu and Santos, Matheus and Bartlett, Ben and Dooly, Gerard and Riordan, James},
+  journal = {IEEE Sensors Journal},
+  volume  = {26},
+  number  = {6},
+  pages   = {7853--7874},
+  year    = {2026},
+  doi     = {10.1109/JSEN.2026.3658228}
+}
+```
