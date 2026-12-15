@@ -7,7 +7,7 @@ This is a GPU implementation of PointPillars for a LiDAR stream that arrives in 
 * The changes are pushed through the network **incrementally** with **gather → cuBLAS GEMM → scatter-add** sparse convolutions.
 * The full **SSD detection head** runs on the GPU, from the head convolution through decoding and top-K to rotated BEV NMS.
 
-This is the corrected and completed version of `Manduhu-ai/cuda_pointpillars`. The design is unchanged: receive queue, grid queue, bit-mask compaction, scatter-based sparse conv, subM convs and deconv merge. The bugs that stopped it from working are listed below.
+This is the completed version, The design is : receive queue, grid queue, bit-mask compaction, scatter-based sparse conv, subM convs and deconv merge. The bugs that stopped it from working are listed below.
 
 ## Build
 
