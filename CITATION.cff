@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the SSCATeR paper below."
+type: software
+title: "SSCATeR-PointPillars-baseline"
+abstract: "Streaming PointPillars on CUDA for a LiDAR stream that arrives in 10 ms chunks. Only the pillars that changed are recomputed, using scatter-based sparse convolution with temporal data recycling, and the SSD detection head runs on the GPU."
+authors:
+  - given-names: Manduhu
+    family-names: Manduhu
+repository-code: "https://github.com/Manduhu-ai/SSCATeR-PointPillars-baseline"
+url: "https://arxiv.org/abs/2512.08557"
+license: Apache-2.0
+keywords:
+  - sscater
+  - lidar
+  - point-cloud
+  - 3d-object-detection
+  - pointpillars
+  - sparse-convolution
+  - cuda
+preferred-citation:
+  type: article
+  title: "SSCATeR: Sparse Scatter-Based Convolution Algorithm with Temporal Data Recycling for Real-Time 3D Object Detection in LiDAR Point Clouds"
+  authors:
+    - given-names: Alexander
+      family-names: Dow
+    - given-names: Manduhu
+      family-names: Manduhu
+    - given-names: Matheus
+      family-names: Santos
+    - given-names: Ben
+      family-names: Bartlett
+    - given-names: Gerard
+      family-names: Dooly
+    - given-names: James
+      family-names: Riordan
+  journal: "IEEE Sensors Journal"
+  volume: 26
+  issue: 6
+  start: 7853
+  end: 7874
+  year: 2026
+  month: 3
+  doi: "10.1109/JSEN.2026.3658228"
+  url: "https://arxiv.org/abs/2512.08557"

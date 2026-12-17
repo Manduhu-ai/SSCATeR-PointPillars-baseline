@@ -1,5 +1,7 @@
 # SSCATeR: 3D object detection every 10 ms on a LiDAR stream (baseline)
 
+![Each 10 ms chunk recomputes only the pillars that changed, sends the change through the network with gather, GEMM and scatter-add, and runs the detection head on the GPU](docs/sscater_pipeline.png)
+
 This is a GPU implementation of PointPillars for a LiDAR stream that arrives in **10 ms chunks**:
 
 * A 100 ms window is kept as 10 slots of 10 ms.
@@ -165,6 +167,8 @@ The default anchor table has 21 entries: 7 sizes × 3 yaws. This is a placeholde
 | `lidar_input.cuh` | synthetic scanning LiDAR and KITTI input |
 | `tools/check_reference.py` | dense NumPy reference |
 | `tools/cpu_emulator/` | CPU emulation for testing without a GPU |
+| `docs/sscater_pipeline.png` | the diagram at the top |
+| `LICENSE`, `CITATION.cff` | Apache License 2.0; citation data for GitHub's "Cite this repository" |
 
 ## Citation
 
@@ -182,3 +186,7 @@ If you use this code, please cite:
   doi     = {10.1109/JSEN.2026.3658228}
 }
 ```
+
+## License
+
+Copyright 2026 Manduhu. The code is licensed under the [Apache License 2.0](LICENSE).
